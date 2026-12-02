@@ -1,12 +1,14 @@
-# 📊 Daily Research Report — 2026-12-01
-*Generated: 2026-12-01 14:38*
+# 📊 Daily Research Report — 2026-12-02
+*Generated: 2026-12-02 14:40*
 
 ---
 ## 🌍 Market Context
 
-**Regime:** ➡ NEUTRAL — Mixed conditions. Prefer selective, cleaner setups only.
-**SPY:** +0.34%
-**SPY RSI(14):** 44.7
+**Regime:** 〰 CHOPPY — Directionless and noisy. Avoid chasing; wait for clarity.
+**SPY:** -0.20%
+**SPY RSI(14):** 41.6
+
+> ⚠️ **Research posture:** Market is noisy. Keep standards high and avoid overtrading.
 
 ---
 ## ⭐ High Conviction Picks
@@ -17,69 +19,54 @@
 ## 📋 Action Summary
 
 **🟢 ACTIONABLE:** None today
-**⚪ MONITOR (3):** `PLTR` · `GOOGL` · `AVGO`
-**⛔ IGNORE (17):** `AAPL` · `META` · `AMD` · `TSLA` · `BAC` · `COST`
+**⚪ MONITOR (1):** `PLTR`
+**⛔ IGNORE (19):** `BAC` · `LLY` · `AMZN` · `GS` · `AAPL` · `AMD`
 
 ---
 ## 🎯 Research Ideas
 
 ### ⚪ #1 PLTR — ▲ LONG | MONITOR | Score: 51/85
 
-**Price Snapshot:** $173.06 (+2.8%) | **RSI:** 53.0 | **Vol ratio:** 0.09x | **ATR:** 8.9973 | **vs MA20:** above ✅
+**Price Snapshot:** $181.75 (+0.7%) | **RSI:** 56.2 | **Vol ratio:** 0.07x | **ATR:** 9.2965 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `17.6/25` | MarketConf `14.0/20` | RegimeFit `9.0/15` | RelOpp `2.4/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
-
-**Strategy Bucket:** `post_earnings_drift`
-
-**What & Why:** LONG. Palantir is gaining momentum following 'Buy' ratings from Bernstein and Stifel [1] and record revenue growth that suggests significant upside potential [2]. The price action above the MA20 indicates a recovery trend despite immediate overhead resistance [3].
-
-**Entry Consideration:** Enter on a confirmed break above $174.00 or a limit order near $171.50.
-**Risk / Invalidation Level:** Stop loss set at $163.50, just below the 20-day moving average.
-**Initial Upside / Downside Case:** $182.00 (MA50 level) with a 1-2 week timeframe.
-**Key Risk:** ❌ Strong technical resistance following the recent earnings beat may limit immediate upside.
-
-### ⚪ #2 GOOGL — ▲ LONG | MONITOR | Score: 50/85
-
-**Price Snapshot:** $296.32 (+0.4%) | **RSI:** 54.6 | **Vol ratio:** 0.09x | **ATR:** 12.1286 | **vs MA20:** above ✅
-
-**Layered Scores:** EventEdge `18.1/25` | MarketConf `12.0/20` | RegimeFit `9.0/15` | RelOpp `2.8/15` | Freshness `10.0/10` | RiskPenalty `-1.5`
+**Layered Scores:** EventEdge `19.5/25` | MarketConf `14.0/20` | RegimeFit `7.0/15` | RelOpp `2.4/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
-**What & Why:** LONG. Sentiment is shifting as Wall Street bets the AI selloff has concluded [4], positioning the stock for a technical breakout above the $300 resistance level [2].
+**What & Why:** LONG. Palantir is gaining momentum following multiple 'Buy' initiations from Bernstein and Stifel centered on AI platform growth and record revenue [1, 2, 3]. Analysts project up to 40% upside as raised guidance and enterprise adoption fuel a recovery toward previous highs [5].
 
-**Entry Consideration:** Enter on a confirmed break and hold above $300.00 on the 1-hour chart.
-**Risk / Invalidation Level:** Set stop-loss at $284.00, just below the 20-day moving average.
-**Initial Upside / Downside Case:** $325.00 initial target based on technical forecast [2] over a 5-10 day horizon.
-**Key Risk:** ❌ Heavy resistance at $300.00 and potential for broader market volatility to stall the momentum.
+**Entry Consideration:** Enter on a decisive break above the 50-day moving average ($182.16) to confirm bullish reversal.
+**Risk / Invalidation Level:** Stop loss set at $174.00, below recent consolidation levels and the 20-day moving average.
+**Initial Upside / Downside Case:** Initial target of $195.00 - $200.00 within a 2-week timeframe.
+**Key Risk:** ❌ Potential rejection at the MA50 resistance amid a choppy market regime and SPY weakness.
 
 ---
 ## 📈 Market Instruments
 
-- `QQQ` LONG | IGNORE | score 32
+- `QQQ` LONG | IGNORE | score 34
 
 ---
 ## 📰 Key News (Last 24h)
 
 **COST**  ·  macro
-  ▲ Stock Market Forecast for December 2026: Wall Street Weighs Fed Rate Hikes Against AI Turmoil  [Barron's]
-  ▲ Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings  [CNBC]
+  ▲ The Fed Shouldn’t Raise Interest Rates? Get a Grip  [Bloomberg.com]
+  ▲ Why Costco (COST) is Poised to Beat Earnings Estimates Again  [Yahoo Finance]
 
-**PLTR**  ·  macro
-  ▲ Palantir Stock (PLTR) Rises as Bernstein, Stifel Rate It a ‘Buy’; What’s Driving the Optimism  [TipRanks]
-  ▲ Wall Street sees 40% upside for Palantir stock after record revenue growth and raised guidance.  [Pluang]
+**MSFT**  ·  earnings
+  ▲ Microsoft (MSFT): Accelerating Azure Revenue Growth Drives Quarterly Gains  [Yahoo Finance]
 
-**GOOGL**  ·  earnings
-  ▲ Has Alphabet’s New Profit Turned Into Cash Yet?  [Trefis]
+**META**  ·  earnings
+  ▲ Meta beats OpenAI to market with $299 Muse Charm AI gadget  [Yahoo Finance]
 
-**MA**  ·  macro
-  ▼ Nvidia board reportedly puts major changes on hold as GPU rental rates fall. Stock price below MA target.  [investingLive]
+**PLTR**  ·  earnings
+  ▲ Record Revenue Fuels PLTR Recovery as Bernstein Issues Palantir Technologies Stock Coverage with Buy Rating  [FXLeaders]
 
-**NVDA**  ·  earnings
-  ▲ Amazon’s Trainium3 Beats Nvidia’s GB300 by 2.28x on Performance per Dollar, per SemiAnalysis  [TIKR.com]
+**NVDA**  ·  macro
+  ▲ Analyst Reiterates Buy Rating for Nvidia Stock and Sets NVDA’s 12-month Price Target  [Coinpedia]
+  ▲ Michael Burry: Nvidia “a Heck of a Trade” as Earnings Estimates Hit a Record  [TIKR.com]
 
-**AMD**  ·  ai
-  ▲ AMD vs. Nvidia: Which Artificial Intelligence (AI) Chip Stock Is a Better Buy Through 2030?  [The Motley Fool]
+**ORCL**  ·  earnings
+  ◆ Oracle Stock (ORCL) Looks Cheap Ahead of Earnings for a Very Expensive Reason  [The Globe and Mail]
 
 ---
 ## 🛡 Research Risk Rules
