@@ -1,74 +1,85 @@
-# 📊 Daily Research Report — 2026-12-04
-*Generated: 2026-12-04 14:33*
+# 📊 Daily Research Report — 2026-12-07
+*Generated: 2026-12-07 14:34*
 
 ---
 ## 🌍 Market Context
 
 **Regime:** ➡ NEUTRAL — Mixed conditions. Prefer selective, cleaner setups only.
-**SPY:** -0.50%
-**SPY RSI(14):** 42.7
+**SPY:** -0.56%
+**SPY RSI(14):** 43.7
 
 ---
 ## ⭐ High Conviction Picks
 
-*No signals meet the high conviction gate today.*
+*Eligibility gate: LONG · EventEdge ≥ 15 · Real catalyst · Non-bear · ≤1 per sector*
+
+### META  $648.97 (+3.7%)
+**WATCHLIST** · LONG · EE=18 · post earnings drift · score=52
+> Meta Platforms stock rating reiterated by Morgan Stanley on ad growth, Muse opportunity. Headline tone is positive, current regime keeps this in watchlist statu
 
 ---
 ## 📋 Action Summary
 
 **🟢 ACTIONABLE:** None today
-**⚪ MONITOR (1):** `PLTR`
-**⛔ IGNORE (19):** `LLY` · `GOOGL` · `COST` · `META` · `ARM` · `MSFT`
+**🟡 WATCHLIST (1):** `META`
+**⛔ IGNORE (19):** `AMZN` · `NFLX` · `SOFI` · `COIN` · `GLD` · `AAPL`
+
+---
+## 🏆 Top Trade
+
+**META — LONG | WATCHLIST | Score: 52**
+
+> Meta Platforms stock rating reiterated by Morgan Stanley on ad growth, Muse opportunity. Headline tone is positive, current regime keeps this in watchlist status.
+
+| Entry | Stop | Target | Risk | Reward |
+|-------|------|--------|------|--------|
+| ~$648.97 | $618.42 (-4.7%) | $710.08 (+9.4%) | 1R | 2R |
 
 ---
 ## 🎯 Research Ideas
 
-### ⚪ #1 PLTR — ▲ LONG | MONITOR | Score: 51/85
+### 🟡 #1 META — ▲ LONG | WATCHLIST | Score: 52/85
 
-**Price Snapshot:** $182.76 (+0.6%) | **RSI:** 59.8 | **Vol ratio:** 0.05x | **ATR:** 9.023 | **vs MA20:** above ✅
+**Price Snapshot:** $648.97 (+3.7%) | **RSI:** 55.3 | **Vol ratio:** 0.06x | **ATR:** 25.4607 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `17.0/25` | MarketConf `14.0/20` | RegimeFit `8.5/15` | RelOpp `2.4/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
+**Layered Scores:** EventEdge `18.4/25` | MarketConf `14.0/20` | RegimeFit `8.5/15` | RelOpp `2.4/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
-**What & Why:** Palantir Stock Advance Sets Up Profit Opportunity With A Bull Put Spread. Headline tone is positive, current regime keeps this in monitor status.
+**What & Why:** Meta Platforms stock rating reiterated by Morgan Stanley on ad growth, Muse opportunity. Headline tone is positive, current regime keeps this in watchlist status.
 
-**Entry Consideration:** Prefer confirmation near $182.76; avoid chasing.
-**Risk / Invalidation Level:** Risk below/above $171.94; MA20 reference $166.74.
-**Initial Upside / Downside Case:** Initial target near $200.81 over 3-5 trading days.
+**Entry Consideration:** Prefer confirmation near $648.97; avoid chasing.
+**Risk / Invalidation Level:** Risk below/above $618.42; MA20 reference $622.59.
+**Initial Upside / Downside Case:** Initial target near $699.89 over 3-5 trading days.
 **Key Risk:** ❌ Thesis fails if regime flips sharply or follow-through absent.
-
----
-## 🌍 Macro Watchlist
-
-- ⛔ `XOM` SHORT | IGNORE | score 36 | —
 
 ---
 ## 📈 Market Instruments
 
-- `SPY` LONG | IGNORE | score 38
-- `QQQ` SHORT | IGNORE | score 36
+- `SPY` SHORT | IGNORE | score 41
 
 ---
 ## 📰 Key News (Last 24h)
 
-**COST**  ·  macro
-  ▼ Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike  [Reuters]
-  ▼ Indian shares extend losses on caution ahead of RBI policy; rate-sensitives drag  [Reuters]
+**NVDA**  ·  macro
+  ▼ Stocks fall before Nvidia earnings, Fed meeting  [Reuters]
+  ▲ Nvidia Is “Half of Next Year’s Earnings Growth” for the S&P 500, per Citi. The Stock Trades Like It’s Peaked  [Yahoo Finance]
 
-**NVDA**  ·  earnings
-  ▼ Nvidia Shares Fall More Than 3% as OpenAI Revenue Concerns Renew Scrutiny of AI Investment Returns  [Yahoo Finance]
-  ▼ NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips  [24/7 Wall St.]
+**META**  ·  macro
+  ▲ Meta Platforms stock rating reiterated by Morgan Stanley on ad growth, Muse opportunity  [Investing.com]
+
+**GS**  ·  earnings
+  ▲ Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon.  [Yahoo Finance]
+
+**COST**  ·  macro
+  ▲ He Has $600,000 of Company Stock in His 401(k) That Cost $100,000. Roll It to an IRA and All of It Is Taxed as Ordinary Income. Move the Shares to a Brokerage Account and $500,000 Gets Capital Gains Rates  [Yahoo Finance]
+  ▲ COST Stock In Focus Ahead Of Earnings Next Week: RBC Expects Strong Comparable-Sales Growth, But Flags Costco’s Valuation  [Yahoo Finance]
+
+**ADBE**  ·  macro
+  ◆ What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More  [Yahoo Finance]
 
 **AVGO**  ·  earnings
-  ▲ Broadcom Stock (AVGO) Rises as Top Analysts Say Buy Ahead of Q4 Earnings – Here’s Why  [Yahoo Finance]
-
-**PLTR**  ·  earnings
-  ▲ Palantir Stock Advance Sets Up Profit Opportunity With A Bull Put Spread  [Investor's Business Daily]
-  ▲ Palantir Stock Advance Sets Up Profit Play With This Option Trade | Investor's Business Daily  [Investors]
-
-**MSFT**  ·  macro
-  ▲ Microsoft Stock Leads Large Cap Growth Picks As Rate Fears Return  [Simply Wall St]
+  ▲ Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings  [Yahoo Finance]
 
 ---
 ## 🛡 Research Risk Rules
