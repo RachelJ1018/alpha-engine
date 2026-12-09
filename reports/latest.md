@@ -1,88 +1,65 @@
-# 📊 Daily Research Report — 2026-12-08
-*Generated: 2026-12-08 14:34*
+# 📊 Daily Research Report — 2026-12-09
+*Generated: 2026-12-09 14:36*
 
 ---
 ## 🌍 Market Context
 
 **Regime:** 〰 CHOPPY — Directionless and noisy. Avoid chasing; wait for clarity.
-**SPY:** +0.29%
-**SPY RSI(14):** 46.3
+**SPY:** -0.11%
+**SPY RSI(14):** 47.3
 
 > ⚠️ **Research posture:** Market is noisy. Keep standards high and avoid overtrading.
 
 ---
 ## ⭐ High Conviction Picks
 
-*No signals meet the high conviction gate today.*
+*Eligibility gate: LONG · EventEdge ≥ 15 · Real catalyst · Non-bear · ≤1 per sector*
+
+### AMZN  $259.70 (+0.1%)
+**WATCHLIST** · LONG · EE=22 · post earnings drift · score=53
+> LONG. AMZN exhibits relative strength by outperforming the broader tech slump [5] and realizing profit gains from AI-driven investments like Anthropic [4]. Anal
 
 ---
 ## 📋 Action Summary
 
 **🟢 ACTIONABLE:** None today
-**⛔ IGNORE (20):** `AMZN` · `NFLX` · `LLY` · `GLD` · `SOFI` · `GOOGL`
+**🟡 WATCHLIST (1):** `AMZN`
+**⛔ IGNORE (19):** `AMD` · `PLTR` · `GLD` · `SOFI` · `BAC` · `NFLX`
+
+---
+## 🏆 Top Trade
+
+**AMZN — LONG | WATCHLIST | Score: 53**
+
+> LONG. AMZN exhibits relative strength by outperforming the broader tech slump [5] and realizing profit gains from AI-driven investments like Anthropic [4]. Analyst designation as a top pick [1] provides a fundamental floor despite the choppy market regime.
+
+| Entry | Stop | Target | Risk | Reward |
+|-------|------|--------|------|--------|
+| ~$259.70 | $248.51 (-4.3%) | $282.08 (+8.6%) | 1R | 2R |
 
 ---
 ## 🎯 Research Ideas
 
-### ⛔ #1 AMZN — ▲ LONG | IGNORE | Score: 50/85
+### 🟡 #1 AMZN — ▲ LONG | WATCHLIST | Score: 53/85
 
-**Price Snapshot:** $257.30 (+0.8%) | **RSI:** 49.6 | **Vol ratio:** 0.03x | **ATR:** 9.6864 | **vs MA20:** below ⚠️
+**Price Snapshot:** $259.70 (+0.1%) | **RSI:** 44.4 | **Vol ratio:** 0.04x | **ATR:** 9.3264 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `20.6/25` | MarketConf `11.0/20` | RegimeFit `7.0/15` | RelOpp `2.2/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
-
-**Strategy Bucket:** `post_earnings_drift`
-
-
-### ⛔ #2 NFLX — ▲ LONG | IGNORE | Score: 50/85
-
-**Price Snapshot:** $59.59 (+1.0%) | **RSI:** 49.6 | **Vol ratio:** 0.03x | **ATR:** 1.8293 | **vs MA20:** below ⚠️
-
-**Layered Scores:** EventEdge `19.6/25` | MarketConf `11.0/20` | RegimeFit `7.0/15` | RelOpp `3.0/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
+**Layered Scores:** EventEdge `22.1/25` | MarketConf `14.0/20` | RegimeFit `7.0/15` | RelOpp `2.2/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
+**What & Why:** LONG. AMZN exhibits relative strength by outperforming the broader tech slump [5] and realizing profit gains from AI-driven investments like Anthropic [4]. Analyst designation as a top pick [1] provides a fundamental floor despite the choppy market regime.
 
-### ⛔ #3 LLY — ▲ LONG | IGNORE | Score: 49/85
-
-**Price Snapshot:** $1442.97 (+1.0%) | **RSI:** 55.1 | **Vol ratio:** 0.05x | **ATR:** 38.0457 | **vs MA20:** above ✅
-
-**Layered Scores:** EventEdge `17.2/25` | MarketConf `14.0/20` | RegimeFit `7.0/15` | RelOpp `2.2/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
-
-**Strategy Bucket:** `post_earnings_drift`
-
-
-### ⛔ #4 GLD — ▲ LONG | IGNORE | Score: 49/85
-
-**Price Snapshot:** $346.77 (+0.1%) | **RSI:** 46.3 | **Vol ratio:** 0.04x | **ATR:** 8.14 | **vs MA20:** above ✅
-
-**Layered Scores:** EventEdge `17.6/25` | MarketConf `14.0/20` | RegimeFit `7.0/15` | RelOpp `2.4/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
-
-**Strategy Bucket:** `post_earnings_drift`
-
-
-### ⛔ #5 SOFI — ▲ LONG | IGNORE | Score: 49/85
-
-**Price Snapshot:** $12.78 (+0.7%) | **RSI:** 34.6 | **Vol ratio:** 0.03x | **ATR:** 0.6396 | **vs MA20:** below ⚠️
-
-**Layered Scores:** EventEdge `19.6/25` | MarketConf `11.0/20` | RegimeFit `6.0/15` | RelOpp `3.4/15` | Freshness `10.0/10` | RiskPenalty `-1.5`
-
-**Strategy Bucket:** `mean_reversion_long`
-
-
----
-## 📈 Market Instruments
-
-- `QQQ` LONG | IGNORE | score 38
+**Entry Consideration:** Enter on a successful retest of the MA20 ($258.27) or a break above $260.00 with volume.
+**Risk / Invalidation Level:** Daily close below the MA50 ($256.44) or a break of the intraday low.
+**Initial Upside / Downside Case:** $265.00 level for a short-term mean reversion play over 1-2 days.
+**Key Risk:** ❌ Continued broad market choppiness and negative SPY performance dragging down mega-cap tech.
 
 ---
 ## 📰 Key News (Last 24h)
 
 **NVDA**  ·  earnings
   ▲ Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.  [MarketWatch]
-
-**AMZN**  ·  earnings
-  ▲ Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump  [Barron's]
-  ▲ Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade  [Yahoo Finance]
 
 **COST**  ·  earnings
   ▲ Oil-Dri stock jumps on revenue growth despite cost headwinds  [Investing.com]
@@ -91,11 +68,17 @@
   ▼ Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout  [Yahoo Finance]
   ◆ Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus  [Yahoo Finance]
 
+**AMZN**  ·  earnings
+  ▲ Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade  [Yahoo Finance]
+
 **ARM**  ·  earnings
   ▼ Arm Holdings (ARM) Draws Fresh SoftBank Scrutiny After AI Revenue Miss  [Yahoo Finance]
 
-**AAPL**  ·  earnings
-  ▼ Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%  [Yahoo Finance]
+**MSFT**  ·  earnings
+  ▲ Microsoft Stock Ticks Up as MSFT President Pitches AI Safety Law That Turns Cloud Giants into Gatekeepers - TipRanks.com  [Tipranks]
+
+**GOOGL**  ·  earnings
+  ▲ Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold?  [Finance]
 
 ---
 ## 🛡 Research Risk Rules
