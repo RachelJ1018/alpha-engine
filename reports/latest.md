@@ -1,84 +1,70 @@
-# 📊 Daily Research Report — 2026-12-09
-*Generated: 2026-12-09 14:36*
+# 📊 Daily Research Report — 2026-12-10
+*Generated: 2026-12-10 14:36*
 
 ---
 ## 🌍 Market Context
 
-**Regime:** 〰 CHOPPY — Directionless and noisy. Avoid chasing; wait for clarity.
-**SPY:** -0.11%
-**SPY RSI(14):** 47.3
-
-> ⚠️ **Research posture:** Market is noisy. Keep standards high and avoid overtrading.
+**Regime:** ➡ NEUTRAL — Mixed conditions. Prefer selective, cleaner setups only.
+**SPY:** -0.46%
+**SPY RSI(14):** 52.5
 
 ---
 ## ⭐ High Conviction Picks
 
-*Eligibility gate: LONG · EventEdge ≥ 15 · Real catalyst · Non-bear · ≤1 per sector*
-
-### AMZN  $259.70 (+0.1%)
-**WATCHLIST** · LONG · EE=22 · post earnings drift · score=53
-> LONG. AMZN exhibits relative strength by outperforming the broader tech slump [5] and realizing profit gains from AI-driven investments like Anthropic [4]. Anal
+*No signals meet the high conviction gate today.*
 
 ---
 ## 📋 Action Summary
 
 **🟢 ACTIONABLE:** None today
-**🟡 WATCHLIST (1):** `AMZN`
-**⛔ IGNORE (19):** `AMD` · `PLTR` · `GLD` · `SOFI` · `BAC` · `NFLX`
-
----
-## 🏆 Top Trade
-
-**AMZN — LONG | WATCHLIST | Score: 53**
-
-> LONG. AMZN exhibits relative strength by outperforming the broader tech slump [5] and realizing profit gains from AI-driven investments like Anthropic [4]. Analyst designation as a top pick [1] provides a fundamental floor despite the choppy market regime.
-
-| Entry | Stop | Target | Risk | Reward |
-|-------|------|--------|------|--------|
-| ~$259.70 | $248.51 (-4.3%) | $282.08 (+8.6%) | 1R | 2R |
+**⚪ MONITOR (1):** `PLTR`
+**⛔ IGNORE (19):** `META` · `ARM` · `WMT` · `AVGO` · `COST` · `NFLX`
 
 ---
 ## 🎯 Research Ideas
 
-### 🟡 #1 AMZN — ▲ LONG | WATCHLIST | Score: 53/85
+### ⚪ #1 PLTR — ▲ LONG | MONITOR | Score: 50/85
 
-**Price Snapshot:** $259.70 (+0.1%) | **RSI:** 44.4 | **Vol ratio:** 0.04x | **ATR:** 9.3264 | **vs MA20:** above ✅
+**Price Snapshot:** $189.47 (+0.6%) | **RSI:** 73.5 | **Vol ratio:** 0.06x | **ATR:** 8.6098 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `22.1/25` | MarketConf `14.0/20` | RegimeFit `7.0/15` | RelOpp `2.2/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
+**Layered Scores:** EventEdge `16.6/25` | MarketConf `14.0/20` | RegimeFit `8.5/15` | RelOpp `2.2/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
-**What & Why:** LONG. AMZN exhibits relative strength by outperforming the broader tech slump [5] and realizing profit gains from AI-driven investments like Anthropic [4]. Analyst designation as a top pick [1] provides a fundamental floor despite the choppy market regime.
+**What & Why:** LONG. Positive momentum is supported by analysts raising revenue and FCF targets, positioning the stock for a potential retest of the $200 level [1][2]. Strong cash flow expectations continue to drive buyer interest despite high valuation concerns [2].
 
-**Entry Consideration:** Enter on a successful retest of the MA20 ($258.27) or a break above $260.00 with volume.
-**Risk / Invalidation Level:** Daily close below the MA50 ($256.44) or a break of the intraday low.
-**Initial Upside / Downside Case:** $265.00 level for a short-term mean reversion play over 1-2 days.
-**Key Risk:** ❌ Continued broad market choppiness and negative SPY performance dragging down mega-cap tech.
+**Entry Consideration:** Limit entry near $188.50 to allow for minor cooling of the 73.5 RSI while maintaining proximity to current price.
+**Risk / Invalidation Level:** Daily close below $181.48 (MA50) to signal a breakdown of the intermediate trend.
+**Initial Upside / Downside Case:** $200.00 psychological resistance level within the next 30 days.
+**Key Risk:** ❌ Extremely high RSI (73.5) indicates overbought conditions that could trigger a sharp technical pullback.
+
+---
+## 📈 Market Instruments
+
+- `QQQ` SHORT | IGNORE | score 35
 
 ---
 ## 📰 Key News (Last 24h)
 
+**INTC**  ·  earnings
+  ▲ This Is Why Palantir Stock Could Easily Retest $200 Before the Year Ends  [Barchart]
+  ▲ Broadcom gives upbeat outlook, tops revenue and earnings estimates  [Finance]
+
 **NVDA**  ·  earnings
-  ▲ Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.  [MarketWatch]
-
-**COST**  ·  earnings
-  ▲ Oil-Dri stock jumps on revenue growth despite cost headwinds  [Investing.com]
-
-**TSLA**  ·  ma
-  ▼ Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout  [Yahoo Finance]
-  ◆ Stock Futures Rebound As Investors Eye Fed Meeting — NVDA, AVGO, MU, TSLA In Focus  [Yahoo Finance]
-
-**AMZN**  ·  earnings
-  ▲ Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade  [Yahoo Finance]
-
-**ARM**  ·  earnings
-  ▼ Arm Holdings (ARM) Draws Fresh SoftBank Scrutiny After AI Revenue Miss  [Yahoo Finance]
-
-**MSFT**  ·  earnings
-  ▲ Microsoft Stock Ticks Up as MSFT President Pitches AI Safety Law That Turns Cloud Giants into Gatekeepers - TipRanks.com  [Tipranks]
+  ▼ Nvidia: 10-Q Filing Overcomes One of Many Steps Needed to Resolve the Company's Turmoil  [Global]
 
 **GOOGL**  ·  earnings
-  ▲ Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold?  [Finance]
+  ▲ Alphabet (GOOGL): Can Shares Deliver +37% to Reach $390?  [Tickeron]
+
+**COST**  ·  earnings
+  ▲ Ahead of Costco Earnings, Here’s What Barchart Options Data Says Could Come Next for COST Stock  [Barchart]
+
+**WMT**  ·  earnings
+  ▲ Costco Stock (COST) Loses Oppenheimer’s Top Pick Status Ahead of Q1 Earnings — Here’s Why - TipRanks.com  [Tipranks]
+
+**AVGO**  ·  earnings
+  ▲ Broadcom Stock Rises On Fiscal Q4 Beat | Investor's Business Daily  [Investors]
+  ▲ Broadcom Stock (AVGO) Rises After Earnings Top Estimates - TipRanks.com  [Tipranks]
 
 ---
 ## 🛡 Research Risk Rules
