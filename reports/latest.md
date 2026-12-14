@@ -1,104 +1,101 @@
-# 📊 Daily Research Report — 2026-12-11
-*Generated: 2026-12-11 14:35*
+# 📊 Daily Research Report — 2026-12-14
+*Generated: 2026-12-14 14:38*
 
 ---
 ## 🌍 Market Context
 
-**Regime:** 〰 CHOPPY — Directionless and noisy. Avoid chasing; wait for clarity.
-**SPY:** +0.17%
-**SPY RSI(14):** 57.1
-
-> ⚠️ **Research posture:** Market is noisy. Keep standards high and avoid overtrading.
+**Regime:** ➡ NEUTRAL — Mixed conditions. Prefer selective, cleaner setups only.
+**SPY:** +0.67%
+**SPY RSI(14):** 42.1
 
 ---
 ## ⭐ High Conviction Picks
 
-*No signals meet the high conviction gate today.*
+*Eligibility gate: LONG · EventEdge ≥ 15 · Real catalyst · Non-bear · ≤1 per sector*
+
+### PLTR  $182.05 (+1.2%)
+**WATCHLIST** · LONG · EE=18 · post earnings drift · score=53
+> LONG. Positive momentum is sustained by upcoming AI event catalysts showcasing real-world utility in healthcare [4]. Technical strength is confirmed as price ho
 
 ---
 ## 📋 Action Summary
 
 **🟢 ACTIONABLE:** None today
-**⛔ IGNORE (20):** `WMT` · `BAC` · `LLY` · `COST` · `MSFT` · `NVDA`
+**🟡 WATCHLIST (2):** `PLTR` · `AMD`
+**⛔ IGNORE (18):** `LLY` · `GOOGL` · `AVGO` · `NVDA` · `META` · `WMT`
+
+---
+## 🏆 Top Trade
+
+**PLTR — LONG | WATCHLIST | Score: 53**
+
+> LONG. Positive momentum is sustained by upcoming AI event catalysts showcasing real-world utility in healthcare [4]. Technical strength is confirmed as price holds above the MA50 despite high valuation multiples [5].
+
+| Entry | Stop | Target | Risk | Reward |
+|-------|------|--------|------|--------|
+| ~$182.05 | $172.35 (-5.3%) | $201.45 (+10.7%) | 1R | 2R |
 
 ---
 ## 🎯 Research Ideas
 
-### ⛔ #1 WMT — ▲ LONG | IGNORE | Score: 49/85
+### 🟡 #1 PLTR — ▲ LONG | WATCHLIST | Score: 53/85
 
-**Price Snapshot:** $125.49 (+0.7%) | **RSI:** 43.1 | **Vol ratio:** 0.03x | **ATR:** 2.5407 | **vs MA20:** below ⚠️
+**Price Snapshot:** $182.05 (+1.2%) | **RSI:** 68.9 | **Vol ratio:** 0.05x | **ATR:** 8.0814 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `20.4/25` | MarketConf `11.0/20` | RegimeFit `7.0/15` | RelOpp `1.8/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
-
-**Strategy Bucket:** `post_earnings_drift`
-
-
-### ⛔ #2 BAC — ▼ SHORT | IGNORE | Score: 47/85
-
-**Price Snapshot:** $45.31 (-0.0%) | **RSI:** 37.4 | **Vol ratio:** 0.12x | **ATR:** 1.0278 | **vs MA20:** below ⚠️
-
-**Layered Scores:** EventEdge `18.0/25` | MarketConf `14.0/20` | RegimeFit `7.0/15` | RelOpp `1.0/15` | Freshness `10.0/10` | RiskPenalty `-3.0`
+**Layered Scores:** EventEdge `17.9/25` | MarketConf `14.0/20` | RegimeFit `9.5/15` | RelOpp `2.4/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
+**What & Why:** LONG. Positive momentum is sustained by upcoming AI event catalysts showcasing real-world utility in healthcare [4]. Technical strength is confirmed as price holds above the MA50 despite high valuation multiples [5].
 
-### ⛔ #3 LLY — ▲ LONG | IGNORE | Score: 46/85
+**Entry Consideration:** Enter near $181.50 on a minor pullback to test the MA50 support level.
+**Risk / Invalidation Level:** Exit if price closes below $178.00, signaling a failure of the current moving average support.
+**Initial Upside / Downside Case:** $190.00 psychological resistance within 1-3 trading sessions.
+**Key Risk:** ❌ Extreme valuation at 79x earnings creates high sensitivity to any negative guidance shifts [5].
 
-**Price Snapshot:** $1372.53 (+0.2%) | **RSI:** 55.1 | **Vol ratio:** 0.03x | **ATR:** 36.7571 | **vs MA20:** below ⚠️
+### 🟡 #2 AMD — ▲ LONG | WATCHLIST | Score: 53/85
 
-**Layered Scores:** EventEdge `17.1/25` | MarketConf `11.0/20` | RegimeFit `7.0/15` | RelOpp `2.2/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
+**Price Snapshot:** $424.31 (+1.0%) | **RSI:** 44.8 | **Vol ratio:** 0.08x | **ATR:** 31.25 | **vs MA20:** below ⚠️
 
-**Strategy Bucket:** `post_earnings_drift`
-
-
-### ⛔ #4 COST — ▲ LONG | IGNORE | Score: 46/85
-
-**Price Snapshot:** $1067.18 (+0.1%) | **RSI:** 48.2 | **Vol ratio:** 0.04x | **ATR:** 17.9718 | **vs MA20:** below ⚠️
-
-**Layered Scores:** EventEdge `17.1/25` | MarketConf `11.0/20` | RegimeFit `7.0/15` | RelOpp `1.8/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
+**Layered Scores:** EventEdge `20.3/25` | MarketConf `11.0/20` | RegimeFit `9.5/15` | RelOpp `2.8/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
+**What & Why:** LONG. AMD is positioned for a tactical recovery as the broader chip sector attempts to rebound following Nvidia's positive price action [4]. Despite recent decoupling from peers [2], the current RSI of 44.8 suggests an oversold bounce toward the MA20 is probable.
 
-### ⛔ #5 MSFT — ▼ SHORT | IGNORE | Score: 46/85
-
-**Price Snapshot:** $440.32 (-0.3%) | **RSI:** 32.9 | **Vol ratio:** 0.04x | **ATR:** 15.5199 | **vs MA20:** below ⚠️
-
-**Layered Scores:** EventEdge `17.9/25` | MarketConf `12.0/20` | RegimeFit `7.0/15` | RelOpp `2.0/15` | Freshness `10.0/10` | RiskPenalty `-3.0`
-
-**Strategy Bucket:** `post_earnings_drift`
-
+**Entry Consideration:** Limit entry near $424.30 or on a break above $426.50 to confirm momentum.
+**Risk / Invalidation Level:** Hard stop at $414.00 to protect against a breakdown to new local lows.
+**Initial Upside / Downside Case:** $448.00 (MA20 level) within a 3-5 day swing timeframe.
+**Key Risk:** ❌ Continued idiosyncratic weakness if the stock fails to track the broader sector rebound led by NVDA.
 
 ---
 ## 📈 Market Instruments
 
-- `QQQ` LONG | IGNORE | score 33
-- `SPY` LONG | IGNORE | score 27
+- `SPY` LONG | IGNORE | score 35
+- `QQQ` LONG | IGNORE | score 32
 
 ---
 ## 📰 Key News (Last 24h)
 
 **NVDA**  ·  earnings
-  ▼ Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q - MarketWatch  [Marketwatch]
+  ▼ Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates  [CNBC]
+  ▲ Are we staring at a once-in-a-decade entry point into beaten-down Nvidia stock?  [Yahoo Finance UK]
 
-**MSFT**  ·  earnings
-  ▼ Microsoft’s stock just had its worst day since June. Here’s why. - MarketWatch  [Marketwatch]
+**GOOGL**  ·  earnings
+  ▼ Warren Buffett Admitted He Missed Out on Investing in Google Early. Alphabet Is Now Berkshire Hathaway's Fourth-Biggest Stock Holding.  [Yahoo Finance]
 
 **AVGO**  ·  earnings
-  ▲ Broadcom (AVGO) Q4 2026 earnings report  [Cnbc]
-  ▼ Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries  [Finance]
+  ▲ Broadcom stock climbs on strong outlook, revenue and earnings beats  [Yahoo Finance]
+  ▼ Stock Futures Fall After Fed Decision — AAPL, ADBE, AVGO In Focus  [Yahoo Finance]
 
-**PLTR**  ·  earnings
-  ▲ Palantir (PLTR) Is Up +12.4% in a Month: The Thinking Machines Deal, the Earnings Reset, and the Valuation Question  [Tickeron]
+**ORCL**  ·  macro
+  ▼ NVDA, MSFT, ORCL: Fed’s Kashkari Dismisses “AI Bubble” Fears. Which AI Stock Has the Most Upside?  [TipRanks]
 
-**META**  ·  earnings
-  ▲ Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over? | The Motley Fool  [Fool]
+**JPM**  ·  earnings
+  ▲ JPMorgan makes Meta a top 2027 pick on 23% revenue growth, sees AI 'peak burn' next year  [investingLive]
 
-**TSLA**  ·  earnings
-  ▼ Elon Musk sends a stark signal to Meta stock investors - TheStreet  [Thestreet]
-
-**GOOGL**  ·  macro
-  ▲ Alphabet Class A: GOOGL Stock Price Quote & News | Robinhood  [Robinhood]
+**MU**  ·  earnings
+  ▼ Dow Jones Futures Rise, Anthropic Falls On OpenAI, IPO Lockup Expiry. Oracle, Micron Earnings Ahead.  [Investor's Business Daily]
 
 ---
 ## 🛡 Research Risk Rules
