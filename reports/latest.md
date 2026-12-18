@@ -1,106 +1,108 @@
-# 📊 Daily Research Report — 2026-12-17
-*Generated: 2026-12-17 14:34*
+# 📊 Daily Research Report — 2026-12-18
+*Generated: 2026-12-18 14:33*
 
 ---
 ## 🌍 Market Context
 
-**Regime:** 📈 BULL — Broad market rising. Long setups have better follow-through.
-**SPY:** +1.50%
-**SPY RSI(14):** 38.0
-
-> ✅ **Research posture:** Market is supportive. Long ideas have a better chance of follow-through.
+**Regime:** ➡ NEUTRAL — Mixed conditions. Prefer selective, cleaner setups only.
+**SPY:** -0.49%
+**SPY RSI(14):** 41.5
 
 ---
 ## ⭐ High Conviction Picks
 
 *Eligibility gate: LONG · EventEdge ≥ 15 · Real catalyst · Non-bear · ≤1 per sector*
 
-### META  $689.92 (+1.8%)
-**WATCHLIST** · LONG · EE=18 · post earnings drift · score=56
-> LONG. META demonstrates significant relative strength by gaining 10% during a period of market weakness, indicating strong institutional accumulation [1, 3]. Cu
+### AMZN  $259.65 (+0.1%)
+**WATCHLIST** · LONG · EE=20 · post earnings drift · score=52
+> LONG. Amazon exhibits relative strength against a declining SPY, bolstered by a price target increase from Wells Fargo [2] and positive technical positioning ab
 
 ---
 ## 📋 Action Summary
 
 **🟢 ACTIONABLE:** None today
-**🟡 WATCHLIST (3):** `META` · `AMZN` · `GOOGL`
-**⚪ MONITOR (4):** `AVGO` · `GS` · `ARM` · `PLTR`
-**⛔ IGNORE (13):** `JPM` · `MSFT` · `AMD` · `TSLA` · `GLD` · `LLY`
+**🟡 WATCHLIST (1):** `AMZN`
+**⚪ MONITOR (2):** `ARM` · `IWM`
+**⛔ IGNORE (17):** `GOOGL` · `SOFI` · `MSFT` · `META` · `PLTR` · `JPM`
 
 ---
 ## 🏆 Top Trade
 
-**META — LONG | WATCHLIST | Score: 56**
+**AMZN — LONG | WATCHLIST | Score: 52**
 
-> LONG. META demonstrates significant relative strength by gaining 10% during a period of market weakness, indicating strong institutional accumulation [1, 3]. Current price action remains well above the MA20 and MA50, suggesting momentum will continue within the broader bull market regime.
+> LONG. Amazon exhibits relative strength against a declining SPY, bolstered by a price target increase from Wells Fargo [2] and positive technical positioning above key moving averages [5].
 
 | Entry | Stop | Target | Risk | Reward |
 |-------|------|--------|------|--------|
-| ~$689.92 | $659.91 (-4.3%) | $749.94 (+8.7%) | 1R | 2R |
+| ~$259.65 | $251.28 (-3.2%) | $276.39 (+6.4%) | 1R | 2R |
 
 ---
 ## 🎯 Research Ideas
 
-### 🟡 #1 META — ▲ LONG | WATCHLIST | Score: 56/85
+### 🟡 #1 AMZN — ▲ LONG | WATCHLIST | Score: 52/85
 
-**Price Snapshot:** $689.92 (+1.8%) | **RSI:** 66.5 | **Vol ratio:** 0.04x | **ATR:** 25.0069 | **vs MA20:** above ✅
+**Price Snapshot:** $259.65 (+0.1%) | **RSI:** 51.1 | **Vol ratio:** 0.17x | **ATR:** 6.975 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `17.9/25` | MarketConf `14.0/20` | RegimeFit `13.5/15` | RelOpp `2.2/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
-
-**Strategy Bucket:** `post_earnings_drift`
-
-**What & Why:** LONG. META demonstrates significant relative strength by gaining 10% during a period of market weakness, indicating strong institutional accumulation [1, 3]. Current price action remains well above the MA20 and MA50, suggesting momentum will continue within the broader bull market regime.
-
-**Entry Consideration:** Enter on a minor intraday dip toward $688 or a break above $692 with volume confirmation.
-**Risk / Invalidation Level:** Daily close below $675 or a break of the MA20 at $637.02.
-**Initial Upside / Downside Case:** $715.00 initial target within 1-3 trading sessions.
-**Key Risk:** ❌ Profit-taking pressure following the recent 10% weekly rally and high RSI levels.
-
-### 🟡 #2 AMZN — ▲ LONG | WATCHLIST | Score: 55/85
-
-**Price Snapshot:** $254.57 (+1.7%) | **RSI:** 50.5 | **Vol ratio:** 0.06x | **ATR:** 6.9332 | **vs MA20:** above ✅
-
-**Layered Scores:** EventEdge `17.2/25` | MarketConf `14.0/20` | RegimeFit `13.5/15` | RelOpp `2.2/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
+**Layered Scores:** EventEdge `19.8/25` | MarketConf `14.0/20` | RegimeFit `8.5/15` | RelOpp `2.2/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
-**What & Why:** LONG. AMZN is reclaiming its 20-day moving average ($254.55) amid a broader bull market regime and positive sentiment regarding long-term profitability surprises [4]. The stock shows relative strength compared to AI-sector peers facing deeper volatility [1].
+**What & Why:** LONG. Amazon exhibits relative strength against a declining SPY, bolstered by a price target increase from Wells Fargo [2] and positive technical positioning above key moving averages [5].
 
-**Entry Consideration:** Entry on a confirmed hold above the MA20 ($254.55) with increasing volume.
-**Risk / Invalidation Level:** Daily close below $250.00 or the current session low.
-**Initial Upside / Downside Case:** Initial target at the 50-day moving average ($256.29) within 1-2 trading sessions.
-**Key Risk:** ❌ Extremely low relative volume (0.06x) suggests the current price action may lack institutional conviction.
+**Entry Consideration:** Limit orders near $259.65 or on a shallow pullback to the 50-day MA ($256.50).
+**Risk / Invalidation Level:** Hard stop below the 20-day MA at $254.50.
+**Initial Upside / Downside Case:** Initial target of $268.00 within 3-5 trading sessions.
+**Key Risk:** ❌ Broader tech sector weakness driven by Nvidia's decline could cap upside momentum.
 
-### ⚪ #3 GS — ▲ LONG | MONITOR | Score: 52/85
+### ⚪ #2 ARM — ▲ LONG | MONITOR | Score: 50/85
 
-**Price Snapshot:** $806.51 (+1.7%) | **RSI:** 49.6 | **Vol ratio:** 0.04x | **ATR:** 21.6586 | **vs MA20:** below ⚠️
+**Price Snapshot:** $188.63 (-2.1%) | **RSI:** 57.4 | **Vol ratio:** 0.09x | **ATR:** 11.9377 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `18.5/25` | MarketConf `9.0/20` | RegimeFit `13.5/15` | RelOpp `2.8/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
+**Layered Scores:** EventEdge `19.9/25` | MarketConf `11.0/20` | RegimeFit `8.5/15` | RelOpp `3.0/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
-**What & Why:** LONG. GS is showing intraday strength (+1.71%) within a strong BULL market regime, suggesting a recovery from the recent slump noted in [5]. The neutral RSI of 49.6 provides room for a mean-reversion move toward the MA20 as the broader market rallies.
+**What & Why:** LONG. ARM is positioned to benefit from positive AI sector momentum following Oracle's earnings and upward revisions to its 2027 growth outlook [1, 4]. The current dip offers a tactical entry point as the stock remains well above its MA20 despite broader market weakness [5].
 
-**Entry Consideration:** Limit order near $809.50 to capture momentum as price reclaims the MA20.
-**Risk / Invalidation Level:** Hard stop at $792.00, just below the recent intraday support level.
-**Initial Upside / Downside Case:** $835.00 representing a partial retracement toward the MA50 over 3-5 days.
-**Key Risk:** ❌ Extremely low volume (0.04x) suggests lack of institutional conviction in the current bounce.
+**Entry Consideration:** Enter on a successful retest of the $185-$188 support zone or a move back above $190.
+**Risk / Invalidation Level:** Daily close below $180 or a break of the MA20 at $166.35.
+**Initial Upside / Downside Case:** $195.00 to $200.00 range within 1-5 trading sessions.
+**Key Risk:** ❌ Continued selling pressure in the broader semiconductor sector or failure to reclaim the MA50.
+
+### ⚪ #3 IWM — ▼ SHORT | MONITOR | Score: 50/85
+
+**Price Snapshot:** $264.63 (-0.1%) | **RSI:** 38.8 | **Vol ratio:** 0.06x | **ATR:** 4.36 | **vs MA20:** below ⚠️
+
+**Layered Scores:** EventEdge `15.3/25` | MarketConf `14.0/20` | RegimeFit `8.5/15` | RelOpp `2.2/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
+
+**Strategy Bucket:** `macro_beta_rebound`
+
+**What & Why:** SHORT. IWM is exhibiting bearish momentum as it trades below both its MA20 and MA50, supported by negative sentiment and macro uncertainty [3]. Increased put activity at the $264 strike suggests market participants are positioning for further downside [5].
+
+**Entry Consideration:** Enter on a failed retest of $265.00 or a break below $264.00.
+**Risk / Invalidation Level:** Daily close above the MA20 at $267.03.
+**Initial Upside / Downside Case:** $260.00 initial target / 1-2 day timeframe
+**Key Risk:** ❌ Oversold RSI (38.8) could trigger a technical bounce or mean reversion.
 
 ---
 ## 📈 Market Instruments
 
-- `QQQ` LONG | IGNORE | score 44
-- `SPY` SHORT | IGNORE | score 34
+- `SPY` SHORT | IGNORE | score 43
+- `QQQ` SHORT | IGNORE | score 41
 
 ---
 ## 📰 Key News (Last 24h)
 
 **COST**  ·  macro
-  ▼ FTSE 100 falls 1% ahead of BoE rate decision  [Reuters]
-  ▼ Taiwan Defies Stock Selloff With First Rate Hike Since 2024  [Bloomberg.com]
+  ▼ Strategy Stock’s 56% Price Target Cut Could Spell Trouble for Bitcoin in 2027  [Barron's]
+  ▼ Asia stocks mixed as AI concerns persist; BOJ hikes rates to 31-yr high  [Investing.com]
 
-**GS**  ·  earnings
-  ▼ EssilorLuxottica stock: Goldman Sachs cuts price target on weaker expected revenue growth  [Investing.com]
+**JPM**  ·  earnings
+  ▼ Dr. Oz missed ethics deadline to sell JPMorgan stock, filing reveals  [Cnbc]
+  ▲ J.P. Morgan Survey Underscores Not-for-Profit Healthcare Investment...  [Quantisnow]
+
+**MU**  ·  earnings
+  ▲ Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings  [Yahoo Finance]
 
 **NVDA**  ·  earnings
   ▲ Michael Burry Flips On Nvidia With Long Calls While Doubling Down On Beaten-Down Value Stocks  [Yahoo Finance]
@@ -108,12 +110,6 @@
 
 **MSFT**  ·  earnings
   ▲ 3 AI Stocks With Revenue Growth Up To 35%  [Yahoo Finance]
-
-**ARM**  ·  earnings
-  ▲ Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook  [Yahoo Finance]
-
-**MU**  ·  ai
-  ▲ Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?  [Yahoo Finance]
 
 ---
 ## 🛡 Research Risk Rules
