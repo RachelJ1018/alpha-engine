@@ -1,12 +1,12 @@
-# 📊 Daily Research Report — 2026-12-22
-*Generated: 2026-12-22 14:34*
+# 📊 Daily Research Report — 2026-12-23
+*Generated: 2026-12-23 14:34*
 
 ---
 ## 🌍 Market Context
 
 **Regime:** ➡ NEUTRAL — Mixed conditions. Prefer selective, cleaner setups only.
-**SPY:** -0.60%
-**SPY RSI(14):** 45.8
+**SPY:** -0.41%
+**SPY RSI(14):** 46.4
 
 ---
 ## ⭐ High Conviction Picks
@@ -17,57 +17,52 @@
 ## 📋 Action Summary
 
 **🟢 ACTIONABLE:** None today
-**⚪ MONITOR (1):** `GOOGL`
-**⛔ IGNORE (19):** `AMZN` · `BAC` · `SPY` · `IWM` · `META` · `XOM`
+**⚪ MONITOR (1):** `TSLA`
+**⛔ IGNORE (19):** `GOOGL` · `JPM` · `LLY` · `META` · `TSM` · `AMZN`
 
 ---
 ## 🎯 Research Ideas
 
-### ⚪ #1 GOOGL — ▲ LONG | MONITOR | Score: 50/85
+### ⚪ #1 TSLA — ▲ LONG | MONITOR | Score: 50/85
 
-**Price Snapshot:** $287.53 (-0.9%) | **RSI:** 47.0 | **Vol ratio:** 0.06x | **ATR:** 8.5792 | **vs MA20:** above ✅
+**Price Snapshot:** $388.11 (-0.9%) | **RSI:** 36.3 | **Vol ratio:** 0.03x | **ATR:** 17.6521 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `21.4/25` | MarketConf `11.0/20` | RegimeFit `8.5/15` | RelOpp `2.8/15` | Freshness `10.0/10` | RiskPenalty `-3.5`
+**Layered Scores:** EventEdge `18.8/25` | MarketConf `11.0/20` | RegimeFit `8.5/15` | RelOpp `2.0/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
 
-**Strategy Bucket:** `post_earnings_drift`
+**Strategy Bucket:** `relative_strength_long`
 
-**What & Why:** LONG. Alphabet's Gemini Helium achieves top-tier AI performance at significantly lower costs, positioning the firm for margin expansion and market share gains [1]. Long-term upside is supported by proprietary AI chip revenue potential and aggressive analyst price targets [3, 5].
+**What & Why:** LONG. TSLA is testing support near its MA20 ($384.16) with an RSI of 36.3 indicating near-oversold conditions, while analysts highlight its return to market leadership [2]. Speculation regarding a future SpaceX merger and robotaxi dominance provides a bullish narrative that continues to attract significant retail interest [1][4].
 
-**Entry Consideration:** Look for entry on a successful test of the MA20 support near $281.50 or a reversal candle at current levels.
-**Risk / Invalidation Level:** Daily close below the MA20 ($281.01) or a break of the $278 support level.
-**Initial Upside / Downside Case:** Primary target at the MA50 ($294.78) within a 5-10 day horizon.
-**Key Risk:** ❌ Broader market correlation as SPY weakness may suppress individual stock momentum despite positive AI catalysts.
+**Entry Consideration:** Entry near MA20 support ($384.16) or on a confirmed bounce from $385.
+**Risk / Invalidation Level:** Daily close below MA50 ($381.98) or a break of the $380 psychological level.
+**Initial Upside / Downside Case:** $400.00 psychological resistance / 1-3 trading sessions.
+**Key Risk:** ❌ Broader market weakness (SPY -0.41%) dragging down high-beta growth stocks.
 
 ---
 ## 📈 Market Instruments
 
-- `SPY` LONG | IGNORE | score 46
-- `QQQ` LONG | IGNORE | score 36
+- `SPY` LONG | IGNORE | score 40
 
 ---
 ## 📰 Key News (Last 24h)
 
-**NVDA**  ·  earnings
-  ▲ 28 of 30 Chip Stocks Are Now Beating Nvidia  [Yahoo Finance]
+**AVGO**  ·  earnings
+  ▲ Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue  [WSJ]
+  ▲ This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)  [The Motley Fool]
 
 **PLTR**  ·  earnings
-  ◆ Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock  [Yahoo Finance]
+  ▲ Palantir Stock Is About $3 a Share From $500 Billion. Time to Take Profits?  [Yahoo Finance]
+  ◆ Weekly Recap: Palantir revenue rose 96% and JPMorgan set $262 target  [TradingView]
 
-**AAPL**  ·  earnings
-  ▼ Missed Apple's Run? What Holders Had To Believe  [Yahoo Finance]
-
-**LLY**  ·  earnings
-  ▲ Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?  [The Globe and Mail]
+**MSFT**  ·  macro
+  ▲ Microsoft Corporation (MSFT) Outperformed on Accelerated Azure Cloud Business  [Yahoo Finance]
+  ▲ Microsoft Stock News: MSFT in Focus as Latest Corporate Development Raises Key Questions  [kalkine.ca]
 
 **COST**  ·  earnings
-  ▼ Missed Costco Wholesale (COST)'s Run? Here Is What Holders Saw  [Simply Wall St]
-  ▲ Costco Or Coca-Cola Stock? 47x Vs 27x Profit  [Trefis]
+  ▲ Earnings Beat Tests The Costco Stock Case  [Yahoo Finance]
 
-**GOOGL**  ·  ai
-  ▲ Google Gemini Helium Matches Claude Opus 5.5 on AI Intelligence Index at Less Than One-Third of Its Cost; Alphabet Stocks Rally  [Kotak Neo]
-
-**AVGO**  ·  earnings
-  ▲ Broadcom Inc (NASDAQ: AVGO): AI Mix Pressures Gross Margin as 3% Premium Leaves Downside Despite 100% Growth Guidance  [Kalkine]
+**META**  ·  earnings
+  ▲ Meta Just Gained 11% in a Week as AI Stocks Bounced: Take Profits, or Buy More?  [TIKR.com]
 
 ---
 ## 🛡 Research Risk Rules
