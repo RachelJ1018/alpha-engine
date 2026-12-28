@@ -1,104 +1,100 @@
-# 📊 Daily Research Report — 2026-12-25
-*Generated: 2026-12-25 14:33*
+# 📊 Daily Research Report — 2026-12-28
+*Generated: 2026-12-28 14:33*
 
 ---
 ## 🌍 Market Context
 
 **Regime:** ➡ NEUTRAL — Mixed conditions. Prefer selective, cleaner setups only.
-**SPY:** +0.79%
-**SPY RSI(14):** 56.6
+**SPY:** -0.52%
+**SPY RSI(14):** 58.3
 
 ---
 ## ⭐ High Conviction Picks
 
-*Eligibility gate: LONG · EventEdge ≥ 15 · Real catalyst · Non-bear · ≤1 per sector*
-
-### MSFT  $466.63 (+1.4%)
-**WATCHLIST** · LONG · EE=19 · post earnings drift · score=54
-> LONG. Accelerating Azure growth and AI revenue translation provide a strong fundamental catalyst [1][5], while current price levels offer a contrarian entry poi
-
-### BAC  $47.45 (+1.2%)
-**WATCHLIST** · LONG · EE=20 · macro beta rebound · score=54
-> LONG. Capital relief for BAC provides a catalyst for improved shareholder returns and valuation recovery [4]. Despite Fed rate pressure, the stock's position ab
+*No signals meet the high conviction gate today.*
 
 ---
 ## 📋 Action Summary
 
 **🟢 ACTIONABLE:** None today
-**🟡 WATCHLIST (2):** `MSFT` · `BAC`
-**⛔ IGNORE (18):** `NVDA` · `META` · `LLY` · `AMD` · `AAPL` · `PLTR`
-
----
-## 🏆 Top Trade
-
-**MSFT — LONG | WATCHLIST | Score: 54**
-
-> LONG. Accelerating Azure growth and AI revenue translation provide a strong fundamental catalyst [1][5], while current price levels offer a contrarian entry point following recent weakness [4].
-
-| Entry | Stop | Target | Risk | Reward |
-|-------|------|--------|------|--------|
-| ~$466.63 | $450.50 (-3.5%) | $498.88 (+6.9%) | 1R | 2R |
+**⛔ IGNORE (20):** `NVDA` · `GS` · `TSM` · `BAC` · `GLD` · `AMD`
 
 ---
 ## 🎯 Research Ideas
 
-### 🟡 #1 MSFT — ▲ LONG | WATCHLIST | Score: 54/85
+### ⛔ #1 NVDA — ▲ LONG | IGNORE | Score: 48/85
 
-**Price Snapshot:** $466.63 (+1.4%) | **RSI:** 56.6 | **Vol ratio:** 0.28x | **ATR:** 13.4386 | **vs MA20:** above ✅
+**Price Snapshot:** $138.71 (-2.2%) | **RSI:** 56.5 | **Vol ratio:** 0.07x | **ATR:** 6.4743 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `19.5/25` | MarketConf `14.0/20` | RegimeFit `9.5/15` | RelOpp `2.4/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
+**Layered Scores:** EventEdge `17.6/25` | MarketConf `11.0/20` | RegimeFit `8.5/15` | RelOpp `3.0/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
-**What & Why:** LONG. Accelerating Azure growth and AI revenue translation provide a strong fundamental catalyst [1][5], while current price levels offer a contrarian entry point following recent weakness [4].
 
-**Entry Consideration:** Enter near $466.63 or on a retest of MA20 ($456.63) to ensure support holds.
-**Risk / Invalidation Level:** Daily close below $455.00, invalidating the MA20 support level.
-**Initial Upside / Downside Case:** $485.00 - $495.00 (MA50 area) over the next 5-10 trading sessions.
-**Key Risk:** ❌ Potential for AI infrastructure spending to outpace near-term revenue realization, weighing on margins.
+### ⛔ #2 GS — ▼ SHORT | IGNORE | Score: 47/85
 
-### 🟡 #2 BAC — ▲ LONG | WATCHLIST | Score: 54/85
+**Price Snapshot:** $813.30 (-0.7%) | **RSI:** 54.4 | **Vol ratio:** 0.02x | **ATR:** 18.1532 | **vs MA20:** above ✅
 
-**Price Snapshot:** $47.45 (+1.2%) | **RSI:** 54.9 | **Vol ratio:** 0.34x | **ATR:** 0.9807 | **vs MA20:** above ✅
+**Layered Scores:** EventEdge `16.1/25` | MarketConf `11.0/20` | RegimeFit `8.5/15` | RelOpp `1.6/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
 
-**Layered Scores:** EventEdge `19.7/25` | MarketConf `14.0/20` | RegimeFit `8.5/15` | RelOpp `2.0/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
+**Strategy Bucket:** `relative_strength_long`
+
+
+### ⛔ #3 TSM — ▼ SHORT | IGNORE | Score: 46/85
+
+**Price Snapshot:** $342.79 (-1.5%) | **RSI:** 51.4 | **Vol ratio:** 0.07x | **ATR:** 12.1377 | **vs MA20:** below ⚠️
+
+**Layered Scores:** EventEdge `11.9/25` | MarketConf `14.0/20` | RegimeFit `8.5/15` | RelOpp `2.0/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
+
+**Strategy Bucket:** `general_setup`
+
+
+### ⛔ #4 BAC — ▼ SHORT | IGNORE | Score: 44/85
+
+**Price Snapshot:** $47.30 (-0.3%) | **RSI:** 55.9 | **Vol ratio:** 0.02x | **ATR:** 0.9536 | **vs MA20:** above ✅
+
+**Layered Scores:** EventEdge `12.3/25` | MarketConf `11.0/20` | RegimeFit `9.5/15` | RelOpp `1.6/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
+
+**Strategy Bucket:** `relative_strength_long`
+
+
+### ⛔ #5 GLD — ▲ LONG | IGNORE | Score: 44/85
+
+**Price Snapshot:** $328.51 (-1.2%) | **RSI:** 35.3 | **Vol ratio:** 0.1x | **ATR:** 6.1686 | **vs MA20:** below ⚠️
+
+**Layered Scores:** EventEdge `16.3/25` | MarketConf `8.0/20` | RegimeFit `7.5/15` | RelOpp `2.6/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
 
 **Strategy Bucket:** `macro_beta_rebound`
 
-**What & Why:** LONG. Capital relief for BAC provides a catalyst for improved shareholder returns and valuation recovery [4]. Despite Fed rate pressure, the stock's position above the MA20 supports a move toward the MA50 [3].
-
-**Entry Consideration:** Limit orders near $47.45 or on a breakout above $47.60.
-**Risk / Invalidation Level:** Daily close below $46.57 (MA20) to invalidate the recovery thesis.
-**Initial Upside / Downside Case:** $48.47 (MA50) within the next 3-5 trading sessions.
-**Key Risk:** ❌ Macro volatility stemming from unexpected Fed policy shifts regarding interest rates.
 
 ---
 ## 📈 Market Instruments
 
-- `SPY` LONG | IGNORE | score 39
+- `QQQ` SHORT | IGNORE | score 41
+- `SPY` SHORT | IGNORE | score 40
 
 ---
 ## 📰 Key News (Last 24h)
 
-**COST**  ·  macro
-  ▲ Dollar heads for best year since 2022 on Fed rate outlook, yuan gains  [Reuters]
-  ▼ Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase  [WSJ]
-
-**MSFT**  ·  earnings
-  ▲ Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth  [Yahoo Finance]
+**MU**  ·  earnings
+  ◆ NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction  [Yahoo Finance]
 
 **NVDA**  ·  earnings
-  ◆ Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money  [Yahoo Finance]
-  ▼ Wall Street Keeps Cutting Nvidia's Price Target. So Why Are Analysts Still Recommending the Stock?  [The Motley Fool]
+  ▲ 3 reasons why Nvidia stock could rise 63.7% and beat the S&P 500 in 2027  [Yahoo Finance UK]
+  ▲ NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?  [The Globe and Mail]
 
-**SHOP**  ·  earnings
-  ▲ Shopify Stock Is 74 Cents From a Record at 109 Times Earnings. Time to Take Profits?  [24/7 Wall St.]
+**PLTR**  ·  earnings
+  ▲ Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide  [Foreign Policy Journal]
+
+**MSFT**  ·  earnings
+  ▲ MSFT Stock: Citi Lowers Target to $650, Keeps Buy Rating  [GuruFocus]
 
 **LLY**  ·  earnings
-  ▲ Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June  [The Globe and Mail]
+  ▲ Eli Lilly Stock (LLY) Is Up 25.6% in 2026; Profit, 51%  [FourWeekMBA]
 
-**ARM**  ·  earnings
-  ▼ Missed Arm's Run? Here Is What Holders Had To Believe  [Simply Wall St]
+**COST**  ·  earnings
+  ▼ Cyient DLM stock price tanks 20% on FY27 guidance cut  [Business Standard]
+  ▲ IPO Listing Today: Anjali LabTech shares up 55% from issue price band - should investors book profits or hold?  [Livemint]
 
 ---
 ## 🛡 Research Risk Rules
