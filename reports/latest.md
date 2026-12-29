@@ -1,12 +1,14 @@
-# 📊 Daily Research Report — 2026-12-28
-*Generated: 2026-12-28 14:33*
+# 📊 Daily Research Report — 2026-12-29
+*Generated: 2026-12-29 14:33*
 
 ---
 ## 🌍 Market Context
 
-**Regime:** ➡ NEUTRAL — Mixed conditions. Prefer selective, cleaner setups only.
-**SPY:** -0.52%
-**SPY RSI(14):** 58.3
+**Regime:** 〰 CHOPPY — Directionless and noisy. Avoid chasing; wait for clarity.
+**SPY:** +0.00%
+**SPY RSI(14):** 58.2
+
+> ⚠️ **Research posture:** Market is noisy. Keep standards high and avoid overtrading.
 
 ---
 ## ⭐ High Conviction Picks
@@ -17,84 +19,55 @@
 ## 📋 Action Summary
 
 **🟢 ACTIONABLE:** None today
-**⛔ IGNORE (20):** `NVDA` · `GS` · `TSM` · `BAC` · `GLD` · `AMD`
+**⚪ MONITOR (1):** `AAPL`
+**⛔ IGNORE (19):** `BAC` · `NVDA` · `LLY` · `AVGO` · `PLTR` · `NFLX`
 
 ---
 ## 🎯 Research Ideas
 
-### ⛔ #1 NVDA — ▲ LONG | IGNORE | Score: 48/85
+### ⚪ #1 AAPL — ▲ LONG | MONITOR | Score: 50/85
 
-**Price Snapshot:** $138.71 (-2.2%) | **RSI:** 56.5 | **Vol ratio:** 0.07x | **ATR:** 6.4743 | **vs MA20:** above ✅
+**Price Snapshot:** $344.46 (+0.2%) | **RSI:** 40.4 | **Vol ratio:** 0.02x | **ATR:** 5.9621 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `17.6/25` | MarketConf `11.0/20` | RegimeFit `8.5/15` | RelOpp `3.0/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
+**Layered Scores:** EventEdge `19.6/25` | MarketConf `14.0/20` | RegimeFit `7.0/15` | RelOpp `1.8/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
+**What & Why:** LONG. Apple's reported dominance in AI performance over Nvidia [2, 5] and strategic supply chain securing with Micron [1] provide a strong fundamental floor. Technical support near the MA20 ($342.2) and a low RSI of 40.4 suggest a tactical entry for a mean-reversion play.
 
-### ⛔ #2 GS — ▼ SHORT | IGNORE | Score: 47/85
-
-**Price Snapshot:** $813.30 (-0.7%) | **RSI:** 54.4 | **Vol ratio:** 0.02x | **ATR:** 18.1532 | **vs MA20:** above ✅
-
-**Layered Scores:** EventEdge `16.1/25` | MarketConf `11.0/20` | RegimeFit `8.5/15` | RelOpp `1.6/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
-
-**Strategy Bucket:** `relative_strength_long`
-
-
-### ⛔ #3 TSM — ▼ SHORT | IGNORE | Score: 46/85
-
-**Price Snapshot:** $342.79 (-1.5%) | **RSI:** 51.4 | **Vol ratio:** 0.07x | **ATR:** 12.1377 | **vs MA20:** below ⚠️
-
-**Layered Scores:** EventEdge `11.9/25` | MarketConf `14.0/20` | RegimeFit `8.5/15` | RelOpp `2.0/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
-
-**Strategy Bucket:** `general_setup`
-
-
-### ⛔ #4 BAC — ▼ SHORT | IGNORE | Score: 44/85
-
-**Price Snapshot:** $47.30 (-0.3%) | **RSI:** 55.9 | **Vol ratio:** 0.02x | **ATR:** 0.9536 | **vs MA20:** above ✅
-
-**Layered Scores:** EventEdge `12.3/25` | MarketConf `11.0/20` | RegimeFit `9.5/15` | RelOpp `1.6/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
-
-**Strategy Bucket:** `relative_strength_long`
-
-
-### ⛔ #5 GLD — ▲ LONG | IGNORE | Score: 44/85
-
-**Price Snapshot:** $328.51 (-1.2%) | **RSI:** 35.3 | **Vol ratio:** 0.1x | **ATR:** 6.1686 | **vs MA20:** below ⚠️
-
-**Layered Scores:** EventEdge `16.3/25` | MarketConf `8.0/20` | RegimeFit `7.5/15` | RelOpp `2.6/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
-
-**Strategy Bucket:** `macro_beta_rebound`
-
+**Entry Consideration:** Enter near $343.50-$344.00, utilizing the MA20 at $342.2 as a primary support zone.
+**Risk / Invalidation Level:** Hard stop below $341.50 to invalidate the thesis if MA20 support fails to hold.
+**Initial Upside / Downside Case:** Initial target of $348.50 to reclaim the MA50 level within 1-3 trading sessions.
+**Key Risk:** ❌ The CHOPPY market regime and warnings of a 'rough patch' in early 2027 [2] may limit immediate momentum.
 
 ---
 ## 📈 Market Instruments
 
-- `QQQ` SHORT | IGNORE | score 41
-- `SPY` SHORT | IGNORE | score 40
+- `QQQ` LONG | IGNORE | score 41
+- `SPY` LONG | IGNORE | score 40
 
 ---
 ## 📰 Key News (Last 24h)
 
-**MU**  ·  earnings
-  ◆ NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction  [Yahoo Finance]
-
-**NVDA**  ·  earnings
-  ▲ 3 reasons why Nvidia stock could rise 63.7% and beat the S&P 500 in 2027  [Yahoo Finance UK]
-  ▲ NVIDIA Fell Nearly 24% in 2026 While Its Revenue Nearly Doubled. Is It the Bargain of 2027?  [The Globe and Mail]
-
-**PLTR**  ·  earnings
-  ▲ Palantir (NASDAQ: PLTR) Stock Faces February Earnings Test As Contract Growth Slows And Investor Camps Divide  [Foreign Policy Journal]
-
 **MSFT**  ·  earnings
-  ▲ MSFT Stock: Citi Lowers Target to $650, Keeps Buy Rating  [GuruFocus]
+  ▲ Better-Than-Expected Earnings Reaffirm Growth Prospects in Microsoft Corp. (MSFT)  [Yahoo Finance]
+  ▲ Microsoft’s Profits Grew 32% Last Quarter, but Its Stock Is Up Just 1.6% Over the Past Year  [24/7 Wall St.]
 
 **LLY**  ·  earnings
-  ▲ Eli Lilly Stock (LLY) Is Up 25.6% in 2026; Profit, 51%  [FourWeekMBA]
+  ▲ Eli Lilly (LLY) Stock May Be 23% Undervalued After Raised 2026 Guidance  [Yahoo Finance]
 
-**COST**  ·  earnings
-  ▼ Cyient DLM stock price tanks 20% on FY27 guidance cut  [Business Standard]
-  ▲ IPO Listing Today: Anjali LabTech shares up 55% from issue price band - should investors book profits or hold?  [Livemint]
+**AAPL**  ·  macro
+  ◆ Micron Just Landed Apple—Why 2027 Earnings Power Still Re-Rates It  [Yahoo Finance]
+
+**GOOGL**  ·  macro
+  ▲ META's Advertising Growth Accelerates: Can GOOGL and AMZN Slow it?  [Yahoo Finance]
+
+**PLTR**  ·  earnings
+  ▲ Prediction: Palantir Stock Could Have Another Breakout Year After 96% Revenue Growth  [24/7 Wall St.]
+
+**NVDA**  ·  earnings
+  ▲ Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years  [The Globe and Mail]
+  ▲ Target Stock Is Beating Nvidia by 86% in 2026  [24/7 Wall St.]
 
 ---
 ## 🛡 Research Risk Rules
