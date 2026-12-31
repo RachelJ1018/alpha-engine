@@ -1,101 +1,94 @@
-# 📊 Daily Research Report — 2026-12-30
-*Generated: 2026-12-30 14:33*
+# 📊 Daily Research Report — 2026-12-31
+*Generated: 2026-12-31 14:33*
 
 ---
 ## 🌍 Market Context
 
 **Regime:** 〰 CHOPPY — Directionless and noisy. Avoid chasing; wait for clarity.
-**SPY:** +0.05%
-**SPY RSI(14):** 56.9
+**SPY:** -0.26%
+**SPY RSI(14):** 64.6
 
 > ⚠️ **Research posture:** Market is noisy. Keep standards high and avoid overtrading.
 
 ---
 ## ⭐ High Conviction Picks
 
-*No signals meet the high conviction gate today.*
+*Eligibility gate: LONG · EventEdge ≥ 15 · Real catalyst · Non-bear · ≤1 per sector*
+
+### AMD  $473.22 (+0.0%)
+**WATCHLIST** · LONG · EE=19 · post earnings drift · score=52
+> LONG. Record data-center revenue and rising x86 market share [2] provide a strong fundamental catalyst ahead of anticipated earnings growth [3][5]. The stock is
 
 ---
 ## 📋 Action Summary
 
 **🟢 ACTIONABLE:** None today
-**⛔ IGNORE (20):** `AAPL` · `AVGO` · `AMD` · `LLY` · `QQQ` · `ARM`
+**🟡 WATCHLIST (1):** `AMD`
+**⛔ IGNORE (19):** `IWM` · `NFLX` · `NVDA` · `PLTR` · `LLY` · `AMZN`
+
+---
+## 🏆 Top Trade
+
+**AMD — LONG | WATCHLIST | Score: 52**
+
+> LONG. Record data-center revenue and rising x86 market share [2] provide a strong fundamental catalyst ahead of anticipated earnings growth [3][5]. The stock is currently trading above its MA20, suggesting a recovery trend toward the MA50.
+
+| Entry | Stop | Target | Risk | Reward |
+|-------|------|--------|------|--------|
+| ~$473.22 | $443.10 (-6.4%) | $533.45 (+12.7%) | 1R | 2R |
 
 ---
 ## 🎯 Research Ideas
 
-### ⛔ #1 AAPL — ▲ LONG | IGNORE | Score: 49/85
+### 🟡 #1 AMD — ▲ LONG | WATCHLIST | Score: 52/85
 
-**Price Snapshot:** $342.08 (-0.4%) | **RSI:** 39.7 | **Vol ratio:** 0.02x | **ATR:** 5.8629 | **vs MA20:** above ✅
+**Price Snapshot:** $473.22 (+0.0%) | **RSI:** 66.5 | **Vol ratio:** 0.02x | **ATR:** 25.0964 | **vs MA20:** above ✅
 
-**Layered Scores:** EventEdge `20.9/25` | MarketConf `11.0/20` | RegimeFit `7.0/15` | RelOpp `1.8/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
-
-**Strategy Bucket:** `post_earnings_drift`
-
-
-### ⛔ #2 AVGO — ▲ LONG | IGNORE | Score: 48/85
-
-**Price Snapshot:** $400.60 (+0.7%) | **RSI:** 83.5 | **Vol ratio:** 0.04x | **ATR:** 16.316 | **vs MA20:** above ✅
-
-**Layered Scores:** EventEdge `19.7/25` | MarketConf `11.0/20` | RegimeFit `7.0/15` | RelOpp `2.4/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
+**Layered Scores:** EventEdge `19.5/25` | MarketConf `14.0/20` | RegimeFit `7.0/15` | RelOpp `2.8/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
 
 **Strategy Bucket:** `post_earnings_drift`
 
+**What & Why:** LONG. Record data-center revenue and rising x86 market share [2] provide a strong fundamental catalyst ahead of anticipated earnings growth [3][5]. The stock is currently trading above its MA20, suggesting a recovery trend toward the MA50.
 
-### ⛔ #3 AMD — ▲ LONG | IGNORE | Score: 48/85
+**Entry Consideration:** Entry near $473.22 or on a minor retracement toward the MA20 at $460.51.
+**Risk / Invalidation Level:** Daily close below $458.00, invalidating the MA20 support level.
+**Initial Upside / Downside Case:** Initial target of $480.32 (MA50) over a 1-2 week timeframe.
+**Key Risk:** ❌ Choppy market regime and negative SPY performance may hinder short-term momentum despite positive sentiment.
 
-**Price Snapshot:** $484.13 (+1.5%) | **RSI:** 60.0 | **Vol ratio:** 0.03x | **ATR:** 27.1629 | **vs MA20:** above ✅
+---
+## 🌍 Macro Watchlist
 
-**Layered Scores:** EventEdge `18.2/25` | MarketConf `12.0/20` | RegimeFit `7.0/15` | RelOpp `2.8/15` | Freshness `10.0/10` | RiskPenalty `-2.0`
-
-**Strategy Bucket:** `post_earnings_drift`
-
-
-### ⛔ #4 LLY — ▲ LONG | IGNORE | Score: 45/85
-
-**Price Snapshot:** $1356.58 (+0.5%) | **RSI:** 33.2 | **Vol ratio:** 0.01x | **ATR:** 24.8021 | **vs MA20:** below ⚠️
-
-**Layered Scores:** EventEdge `16.6/25` | MarketConf `11.0/20` | RegimeFit `7.0/15` | RelOpp `1.8/15` | Freshness `10.0/10` | RiskPenalty `-1.0`
-
-**Strategy Bucket:** `post_earnings_drift`
-
-
-### ⛔ #5 QQQ — ▲ LONG | IGNORE | Score: 45/85
-
-**Price Snapshot:** $676.69 (+0.3%) | **RSI:** 59.7 | **Vol ratio:** 0.03x | **ATR:** 13.3896 | **vs MA20:** above ✅
-
-**Layered Scores:** EventEdge `13.8/25` | MarketConf `14.0/20` | RegimeFit `6.0/15` | RelOpp `1.4/15` | Freshness `10.0/10` | RiskPenalty `-0.0`
-
-**Strategy Bucket:** `general_setup`
-
+- ⛔ `UNH` SHORT | IGNORE | score 33 | —
 
 ---
 ## 📈 Market Instruments
 
-- `QQQ` LONG | IGNORE | score 45
+- `QQQ` LONG | IGNORE | score 34
 
 ---
 ## 📰 Key News (Last 24h)
 
-**COST**  ·  earnings
-  ▲ Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions  [Yahoo Finance]
-  ▲ Costco’s Profit Just Jumped 26% and the Stock Barely Moved. Here’s Why  [24/7 Wall St.]
+**COST**  ·  macro
+  ▼ World shares stay down after hawkish Fed minutes, oil drops  [Reuters]
+  ▼ US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027  [Beinsure]
 
-**ARM**  ·  earnings
-  ▲ ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales  [Yahoo Finance]
+**MSFT**  ·  macro
+  ▼ Microsoft Could Cut 111,500 Jobs By 2028. History Says It Won’t  [Trefis]
+
+**META**  ·  macro
+  ▼ Growing concerns over AI's impact on jobs and society - Meta stock outlook: What should investors watch next?  [The Economic Times]
+
+**GLD**  ·  macro
+  ▼ Gold Rallies, Stocks Don't from 'Insane' Fed Rate-Rise Drop | Gold News  [BullionVault]
+
+**ORCL**  ·  earnings
+  ◆ Snowflake's Product Revenues Accelerate: Can It Outpace AVGO & ORCL?  [TradingView]
 
 **AMD**  ·  earnings
-  ▲ 1 AI Stock to Buy in January Before Its Earnings Double  [Yahoo Finance]
-  ▲ 2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune  [Yahoo Finance]
+  ▲ Key facts: AMD data-center revenue records; x86 share rises; EPYC 9006 production begins  [TradingView]
 
-**JPM**  ·  earnings
-  ▲ JPM Stock Dips as Put Buying Jumps Before Earnings  [GuruFocus]
-
-**AVGO**  ·  earnings
-  ▲ Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion  [TradingView]
-
-**NVDA**  ·  macro
-  ▲ AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes  [TradingView]
+**NVDA**  ·  earnings
+  ▲ AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?  [The Motley Fool]
 
 ---
 ## 🛡 Research Risk Rules
